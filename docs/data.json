@@ -1,0 +1,1592 @@
+{
+ "cards": [
+  {
+   "name": "Seedpacket: Blover",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Blow away all Imps. Remove 1 stack of a random buff from a random enemy. <span class=\"up\">Upgraded: Remove a random buff from a random enemy.</span>",
+   "img": "img/cards/blover_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Cabbage-Pult",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Cabbage-Pult. At the end of your turn, it deals 4<span class=\"up\">(6)</span> damage to the enemy with the most HP.",
+   "img": "img/cards/cabbage_pult_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Cactus",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Cactus. At the end of your turn, it deals 3 damage to a random enemy, twice if it's flying. <span class=\"up\">Upgraded: It also has 1 Thorns.</span>",
+   "img": "img/cards/cactus_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Cattail",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Lily Pad. Plant a Cattail on a Lily Pad: at the end of your turn, it deals 5<span class=\"up\">(7)</span> damage to 2<span class=\"up\">(3)</span> random enemies.",
+   "img": "img/cards/cattail_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Cherry Bomb",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Plant a Cherry Bomb. At the end of your turn, it explodes, dealing 18<span class=\"up\">(22)</span> damage to ALL enemies.",
+   "img": "img/cards/cherry_bomb_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Chomper",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Chomper. When it's ready, it bites the next enemy to hit you for 12<span class=\"up\">(16)</span> damage, then needs a turn to recharge.",
+   "img": "img/cards/chomper_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Cob Cannon",
+   "cost": 5,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have 2 Kernel-Pults. Replace 2 Kernel-Pults with a Cob Cannon: every other turn, at the end of your turn, it deals 25<span class=\"up\">(32)</span> damage to ALL enemies and applies 1<span class=\"up\">(2)</span> Butter.",
+   "img": "img/cards/cob_cannon_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Coffee Bean",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Wake up 1<span class=\"up\">(3)</span> random plant that is on cooldown or dormant.",
+   "img": "img/cards/coffee_bean_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Defend",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Basic",
+   "text": "Gain 5<span class=\"up\">(8)</span> Block.",
+   "img": "img/cards/defend.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Doom-Shroom",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Deal 30<span class=\"up\">(40)</span> damage to ALL enemies. Remove all your plants. Gain 3 Barren Soil.",
+   "img": "img/cards/doom_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Explode-O-Nut",
+   "cost": 0,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Deal 7<span class=\"up\">(10)</span> damage to ALL enemies.",
+   "img": "img/cards/explode_o_nut.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Flower Pot",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Flower Pot. The next Seedpacket you play is 15<span class=\"up\">(25)</span>% stronger (rounded up). Pots stack.",
+   "img": "img/cards/flower_pot_seed_packet.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Fume-Shroom",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Fume-Shroom. At the end of your turn, it deals 3<span class=\"up\">(4)</span> damage to a random enemy, ignoring Block.",
+   "img": "img/cards/fume_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Garlic",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Garlic. For 3 turns, whenever an enemy attacks you, it gains 2<span class=\"up\">(3)</span> Weak.",
+   "img": "img/cards/garlic_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Gatling Pea",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Repeater. Replace a Repeater with a Gatling Pea: at the end of your turn, it deals 3<span class=\"up\">(5)</span> damage to a random enemy 4 times.",
+   "img": "img/cards/gatling_pea_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Gloom-Shroom",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Fume-Shroom. Replace a Fume-Shroom with a Gloom-Shroom: at the end of your turn, it deals 4<span class=\"up\">(6)</span> damage to ALL enemies, ignoring Block.",
+   "img": "img/cards/gloom_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Gold Magnet",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Magnet-Shroom. Replace a Magnet-Shroom with a Gold Magnet: at the start of your turn, remove up to 15<span class=\"up\">(20)</span> Block from a random enemy, with a 25<span class=\"up\">(50)</span>% chance to gain 10 Gold.",
+   "img": "img/cards/gold_magnet_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Grave Buster",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Remove all Block and Artifact from an enemy. <span class=\"up\">Upgraded: 50% chance to gain 25 Gold. 25% chance to gain 1 Energy.</span>",
+   "img": "img/cards/grave_buster_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Hypno-Shroom",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant a Hypno-Shroom. For the next 1<span class=\"up\">(2)</span> turn, the first enemy to attack you each turn hits a random enemy instead (possibly itself).",
+   "img": "img/cards/hypno_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Ice-Shroom",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Plant an Ice-Shroom. At the end of your turn, it applies 4<span class=\"up\">(8)</span> Frost to ALL enemies, then is used up.",
+   "img": "img/cards/ice_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Imitater",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Play a copy of the last Seedpacket you played this combat.",
+   "img": "img/cards/imitater_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Jalapeno",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Rare",
+   "text": "Deal 7<span class=\"up\">(10)</span> damage to ALL enemies and apply 3<span class=\"up\">(4)</span> Burn.",
+   "img": "img/cards/jalapeno_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Kernel-Pult",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Kernel-Pult. At the end of your turn, it deals 3<span class=\"up\">(4)</span> damage to a random enemy, with a 25% chance to apply 1 Butter.",
+   "img": "img/cards/kernel_pult_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Leaf Shield",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Gain 1<span class=\"up\">(2)</span> Block for each plant you have.",
+   "img": null,
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Lily Pad",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Lily Pad. Gain 3<span class=\"up\">(4)</span> Block. A Cattail can be planted on it.",
+   "img": "img/cards/lily_pad_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Magnet-Shroom",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Magnet-Shroom. At the start of your turn, remove up to 10<span class=\"up\">(15)</span> Block from a random enemy.",
+   "img": "img/cards/magnet_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Marigold",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Marigold. Gain 20<span class=\"up\">(40)</span> Gold if you win this combat. <span class=\"up\">Upgraded: Each turn, 25% chance to gain 5 Gold.</span>",
+   "img": "img/cards/marigold_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Melon-Pult",
+   "cost": 3,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant a Melon-Pult. At the end of your turn, it deals 8<span class=\"up\">(11)</span> damage to ALL enemies.",
+   "img": "img/cards/melon_pult_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Peashooter",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Power",
+   "rarity": "// energy cost (Seed Packets are always Power cards",
+   "text": "Plant a Peashooter. At the end of your turn, it deals 3 damage to a random enemy.",
+   "img": "img/cards/peashooter_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Plantern",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Gain 3 Block. Remove 1 stack from 1<span class=\"up\">(2)</span> random debuff on you.",
+   "img": "img/cards/plantern_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Potato Mine",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Potato Mine. After your next turn, the next enemy to hit you takes 12 damage. <span class=\"up\">Upgraded: The next enemy to hit you takes 12 damage.</span>",
+   "img": "img/cards/potato_mine_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Protected Pots",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Whenever you play a Seedpacket, gain 3<span class=\"up\">(4)</span> Block.",
+   "img": "img/cards/protected_pots.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Puff-Shroom",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Puff-Shroom. At the end of your turn, it deals 2<span class=\"up\">(3)</span> damage to a random enemy. Goes dormant after 5 turns.",
+   "img": "img/cards/puff_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Pumpkin",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Pumpkin. Gain 12 Block. <span class=\"up\">Upgraded: Your Block isn't removed at the start of your next turn.</span>",
+   "img": "img/cards/pumpkin_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Repeater",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Repeater. At the end of your turn, it deals 3<span class=\"up\">(4)</span> damage to a random enemy 2 times.",
+   "img": "img/cards/repeater_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Roll-O-Nut",
+   "cost": 0,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Deal 7<span class=\"up\">(10)</span> damage.",
+   "img": "img/cards/roll_o_nut.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Scaredy-Shroom",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Scaredy-Shroom. At the end of your turn, it deals 3<span class=\"up\">(4)</span> damage to a random enemy that does NOT intend to attack.",
+   "img": "img/cards/scaredy_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Sea-Shroom",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Sea-Shroom. At the end of your turn, it deals 1<span class=\"up\">(2)</span> damage to a random enemy.",
+   "img": "img/cards/sea_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seed Grab",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Basic",
+   "text": "Add a random Seedpacket to your hand.",
+   "img": "img/cards/seed_grab.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Snow Pea",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Snow Pea. At the end of your turn, it deals 4<span class=\"up\">(6)</span> damage to a random enemy and applies 2<span class=\"up\">(3)</span> Frost.",
+   "img": "img/cards/snow_pea_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Spikerock",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Spikeweed. Replace a Spikeweed with a Spikerock: whenever an enemy attacks you, deal 3<span class=\"up\">(5)</span> damage back.",
+   "img": "img/cards/spikerock_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Spikeweed",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant a Spikeweed. Whenever an enemy attacks you, deal 2<span class=\"up\">(3)</span> damage back.",
+   "img": "img/cards/spikeweed_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Split Pea",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Split Pea. At the end of your turn, it deals 2<span class=\"up\">(3)</span> damage to a random enemy. At the start of your turn, it deals 2<span class=\"up\">(3)</span> damage to an enemy that hit you.",
+   "img": "img/cards/split_pea_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Squash",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Plant a Squash. At the end of your turn, if an enemy intends to attack, deal 12<span class=\"up\">(16)</span> damage to it. One use.",
+   "img": "img/cards/squash_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Starfruit",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Plant a Starfruit. At the end of your turn, it deals 1<span class=\"up\">(2)</span> damage to a random enemy 5 times.",
+   "img": "img/cards/starfruit_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Strike",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Basic",
+   "text": "Deal 6<span class=\"up\">(9)</span> damage.",
+   "img": "img/cards/strike.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Sun-Shroom",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Sun-Shroom. Gain 1 Energy every other turn. After 5 turns, gain 1<span class=\"up\">(2)</span> Energy every turn instead.",
+   "img": "img/cards/sun_shroom_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Sunflower",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Sunflower. At the start of every other turn <span class=\"up\">Upgraded: each turn</span>, gain 1.",
+   "img": "img/cards/sunflower_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Supreme Seed Grab",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Ancient",
+   "text": "Add 2 random Seedpackets to your hand. They cost 0 this turn.",
+   "img": null,
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Seedpacket: Tall-Nut",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant a Tall-Nut. At the start of your turn, gain 6<span class=\"up\">(12)</span> Block. Stacks.",
+   "img": "img/cards/tall_nut_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Tangle Kelp",
+   "cost": 0,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Tangle Kelp. Apply 2<span class=\"up\">(3)</span> Tangled to the next enemy that attacks you.",
+   "img": "img/cards/tangle_kelp_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Threepeater",
+   "cost": 3,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant a Threepeater. At the end of your turn, it deals 2<span class=\"up\">(3)</span> damage to ALL enemies 6 times.",
+   "img": "img/cards/threepeater_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Torchwood",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant a Torchwood. Pea plants apply 1 Burn per hit <span class=\"up\">Upgraded: and deal 1 extra damage</span>. Snow Peas no longer apply Frost.",
+   "img": "img/cards/torchwood_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Twin Sunflower",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Sunflower. Replace a Sunflower with a Twin Sunflower: at the start of your turn, gain 2<span class=\"up\">(3)</span>.",
+   "img": "img/cards/twin_sunflower_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Umbrella Leaf",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plant an Umbrella Leaf. Gain 1 Buffer.",
+   "img": "img/cards/umbrella_leaf_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Wall-Nut",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Plant a Wall-Nut. At the start of your turn, gain 4<span class=\"up\">(8)</span> Block. Stacks.",
+   "img": "img/cards/wall_nut_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "Seedpacket: Winter Melon",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Can only be played if you have a Melon-Pult. Replace a Melon-Pult with a Winter Melon: at the end of your turn, it deals 11<span class=\"up\">(14)</span> damage to ALL enemies and applies 1<span class=\"up\">(2)</span> Frost.",
+   "img": "img/cards/winter_melon_seed_packet.jpg",
+   "group": "Seedpackets"
+  },
+  {
+   "name": "A Timely Trap",
+   "cost": 3,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Add 3 random Engineering cards to your hand. They cost 3 less this turn. Engineering cards played this turn are set as a trap: at the end of each turn, 1<span class=\"up\">(2)</span> of them goes off.",
+   "img": "img/cards/a_timely_trap.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "AI Orange Juice Container",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "At the end of your turn, gain 3<span class=\"up\">(4)</span> Block.",
+   "img": "img/cards/ai_orange_juice_container.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Anti-Cat Net",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Apply 1 Weak.",
+   "img": "img/cards/anti_cat_net.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Anti-Catnip",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Apply 1 Vulnerable.",
+   "img": "img/cards/anti_catnip.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Blow Over The Nuts!",
+   "cost": 3,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Remove all your Wall-nuts and Tall-nuts. Add a Roll-o-Nut to your hand for each one. <span class=\"up\">Upgraded: Remove all buffs from ALL enemies.</span>",
+   "img": "img/cards/blow_over_the_nuts.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Blueprint",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Add a random Engineering card to your hand.",
+   "img": "img/cards/blueprint.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Car Engine Pancake Grill",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "At the start of your turn, add 1<span class=\"up\">(2)</span> Pancake to your hand.",
+   "img": "img/cards/car_engine_pancake_grill.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Cattail Flood",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Plant 1<span class=\"up\">(3)</span> Cattail. Trigger all Cattails twice.",
+   "img": "img/cards/cattail_flood.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Chomper Chariot",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Plant 2 upgraded Chompers. Gain 8<span class=\"up\">(14)</span> Block.",
+   "img": "img/cards/chomper_chariot.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Clear The Smog",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Remove all debuffs from ALL players and enemies. <span class=\"up\">Upgraded: Add a Sun to your hand.</span>",
+   "img": "img/cards/clear_the_smog.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Contemplate",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Choose 1 of 3 random Engineering cards. Add it to your hand.",
+   "img": "img/cards/contemplate.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Dave-bot 3000",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Add a random L.E.A.F card to your hand. It costs 0 this turn.",
+   "img": null,
+   "group": "Engineering"
+  },
+  {
+   "name": "Electric Unicorn Pistol",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Deal 3<span class=\"up\">(5)</span> damage to a random enemy 3 times.",
+   "img": "img/cards/electric_unicorn_pistol.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Everyone Else!",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Add 3 random Seedpackets to your hand. <span class=\"up\">Upgraded: Seedpackets in your hand cost 1 less this turn.</span>",
+   "img": "img/cards/everyone_else.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Evolution Whiteness",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Evolved plants are 25% stronger (rounded up).",
+   "img": null,
+   "group": "Engineering"
+  },
+  {
+   "name": "Fertilizer",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Token",
+   "text": "The next Seedpacket you play is 25<span class=\"up\">(50)</span>% stronger (rounded up).",
+   "img": "img/cards/fertilizer.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Flower-Bot",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Summon Flower-Bot with 20 HP. If it's already out, it gains 20 Max HP instead.",
+   "img": "img/cards/flower_bot_card.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Flower Bot Strike",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Uncommon",
+   "text": "Flower-Bot deals 3 damage to 3<span class=\"up\">(4)</span> random enemies. Gain 5<span class=\"up\">(10)</span> Block.",
+   "img": "img/cards/flower_bot_strike.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Good Job Sticker",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "A random planted plant (Wall-Nuts and Tall-Nuts too) becomes 10% stronger (rounded down) <span class=\"up\">Upgraded: 20% stronger (rounded up)</span>, at least +1, for the rest of combat.",
+   "img": "img/cards/good_job_sticker.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Good Job Sticker Pack",
+   "cost": 3,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Add 3<span class=\"up\">(4)</span> Good Job Stickers to your hand. They cost 0 this turn.",
+   "img": "img/cards/good_job_sticker_pack.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Heroic Intervention!",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "If you lose HP before your next turn, plant a Squash.",
+   "img": "img/cards/heroic_intervention.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Hose Blast",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Deal 5 damage. <span class=\"up\">Upgraded: Apply Soaked: Frost applied to this enemy is doubled.</span>",
+   "img": "img/cards/hose_blast.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Ice-cream Bots",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "At the start of your turn, apply 1 Frost to ALL enemies.",
+   "img": "img/cards/ice_cream_bots.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Ice-Cream Melta",
+   "cost": 2,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Rare",
+   "text": "Deal 15<span class=\"up\">(20)</span> damage. Apply 3<span class=\"up\">(4)</span> Burn.",
+   "img": "img/cards/ice_cream_melta.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Invisible Mirror",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "When an enemy attacks you, reflect 5<span class=\"up\">(10)</span>% of the damage back at it.",
+   "img": "img/cards/invisible_mirror.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Junkasaurus",
+   "cost": 3,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Rare",
+   "text": "Deal 30<span class=\"up\">(40)</span> damage.",
+   "img": null,
+   "group": "Engineering"
+  },
+  {
+   "name": "Lawnmower",
+   "cost": 3,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Rare",
+   "text": "Deal 10<span class=\"up\">(20)</span> damage. If the enemy is below 20% HP, it dies.",
+   "img": "img/cards/lawnmower.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Lemonade Break!",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Gain 3<span class=\"up\">(7)</span> Block. Draw 1 card.",
+   "img": "img/cards/lemonade_break.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Life Size T-Rex That Breathes Fire",
+   "cost": 9,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Rare",
+   "text": "Deal 75<span class=\"up\">(100)</span> damage to ALL enemies. Apply 25 Burn to ALL enemies.",
+   "img": "img/cards/life_size_trex.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Melon Buffer",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Melons deal 25% more damage (rounded up).",
+   "img": "img/cards/melon_buffer.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Melon Mortar Strike",
+   "cost": 3,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Uncommon",
+   "text": " <span class=\"up\">Upgraded: Frost applied this turn is doubled.</span>3 times: deal 11 damage to ALL enemies, then apply 1 Frost to each for every enemy hit.",
+   "img": "img/cards/melon_mortar_strike.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Pancake",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Token",
+   "text": "Heal 1<span class=\"up\">(2)</span> HP.",
+   "img": "img/cards/pancake.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Pea Ambush",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "All your pea plants fire <span class=\"up\">Upgraded: twice</span>.",
+   "img": "img/cards/pea_ambush.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Pile On!",
+   "cost": 4,
+   "upcost": 3,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Trigger the start of turn and end of turn effects of all your plants.",
+   "img": "img/cards/pile_on.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Plant Food",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Token",
+   "text": "A random plant triggers 3<span class=\"up\">(4)</span> times.",
+   "img": "img/cards/plant_food.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Portal Canceling Frog Ring",
+   "cost": 3,
+   "upcost": 2,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Enemies cannot summon allies.",
+   "img": "img/cards/portal_canceling_frog_ring.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Pult Them",
+   "cost": 3,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Recharge all your Pults, then they fire now. <span class=\"up\">Upgraded: Add a Seedpacket: Melon-Pult to your hand. It costs 0 this turn.</span>",
+   "img": "img/cards/pult_them.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Rally The Peas",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "This turn, pea plants deal 1 extra damage per shot.",
+   "img": "img/cards/rally_the_peas.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Rally The Plants",
+   "cost": 3,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": " <span class=\"up\">Upgraded: Plants are 25% stronger this turn (rounded up).</span>Recharge all plants, then they all trigger on random enemies.",
+   "img": "img/cards/rally_the_plants.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Shovel",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Remove a random plant. Draw 2<span class=\"up\">(3)</span> cards.",
+   "img": null,
+   "group": "Engineering"
+  },
+  {
+   "name": "Snack Break",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Heal 6<span class=\"up\">(12)</span> HP.",
+   "img": "img/cards/snack_break.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Sole",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Token",
+   "text": "The next Engineering card you play this combat is 25% stronger.",
+   "img": "img/cards/sole.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Squash Bombardment",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Replay every Squash you played this combat. <span class=\"up\">Upgraded: Then all your Squash squash random enemies.</span>",
+   "img": "img/cards/squash_bombardment.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Squash Party",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Bring back every Squash used this combat. <span class=\"up\">Upgraded: Add 2 Seedpacket: Squash to your hand.</span>",
+   "img": "img/cards/squash_party.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Starry Ambush",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Plant a Starfruit. All your Starfruits fire <span class=\"up\">Upgraded: twice</span>.",
+   "img": "img/cards/starry_ambush.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Steam Powered Disco Shoes",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Cards that give Block give 2<span class=\"up\">(3)</span> more Block.",
+   "img": "img/cards/steam_powered_disco_shoes.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Sun",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Token",
+   "text": "Gain 1<span class=\"up\">(2)</span>.",
+   "img": "img/cards/sun.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Sun Magnifier",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Plants that make energy make 1 extra.",
+   "img": "img/cards/sun_magnifier.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Sunshine Rally!",
+   "cost": 3,
+   "upcost": 2,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Recharge all your Chompers. All your Sunflowers make their energy.",
+   "img": "img/cards/sunshine_rally.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Supply Wagon",
+   "cost": 3,
+   "upcost": 2,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "3 times: add a Fertilizer or a Plant Food to your hand.",
+   "img": "img/cards/supply_wagon.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Target The Gargantuar!",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Mark the enemy with the highest HP. Plants deal 25% more damage to it.",
+   "img": "img/cards/target_the_gargantuar.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Thrill Of Soles",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Whenever you play an Engineering card, add a Sole to your hand.",
+   "img": "img/cards/thrill_of_soles.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Triggered Traps",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "At the end of your turn, play 1<span class=\"up\">(2)</span> random Engineering card from your hand.",
+   "img": "img/cards/triggered_traps.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Twiddlydink Smash!",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Attack",
+   "rarity": "Uncommon",
+   "text": "Deal 15 damage.",
+   "img": "img/cards/twiddlydink_smash.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Meltable Ice Cream",
+   "cost": -1,
+   "upcost": null,
+   "type": "Curse",
+   "rarity": "Curse",
+   "text": "If this is in your hand at the start of your turn, gain 1 Frost.",
+   "img": "img/cards/unmeltable_ice_cream.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Water Shower",
+   "cost": 3,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "This turn, plant effects are 20% stronger. <span class=\"up\">Upgraded: Recharge 2 random plants.</span>",
+   "img": "img/cards/water_shower.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Zombie Punch Gloves",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Strikes deal 2<span class=\"up\">(3)</span> extra damage, double that to zombies.",
+   "img": "img/cards/zombie_punch_gloves.jpg",
+   "group": "Engineering"
+  },
+  {
+   "name": "Aimed Shot",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Shoot 1 shell for 6<span class=\"up\">(9)</span> damage. Deals double damage to a Vulnerable enemy.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Ammo Check",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Rack ALL shells. Add a random Shell card to your hand for each shell Racked. <span class=\"up\">Upgraded: Upgrade all Shell cards in your hand.</span>",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Ammo Stash",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Add 3 random shell cards to your hand. <span class=\"up\">Upgraded: Upgrade all shell cards in your hand.</span>",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Birdshot Load",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1<span class=\"up\">(2)</span> Birdshot shell. Birdshot hits ALL enemies.",
+   "img": "img/cards/birdshot_load.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Blank Shell",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 Blank Shell. When fired it deals no damage, and your next shotgun attack deals 20<span class=\"up\">(40)</span>% more damage.",
+   "img": "img/cards/blank_shell.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Block Shell",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 Block Shell. When shot, gain 5 Block.",
+   "img": "img/cards/block_shell.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Clear A Jam",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Rack 1. Your next shot deals 25% more damage.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Clear The Chamber",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Rack 1.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Cover Fire",
+   "cost": 2,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Uncommon",
+   "text": "Add a Shoot <span class=\"up\">Upgraded: an upgraded Shoot</span> to your hand. Whenever you fire a shell, gain 3 Block.",
+   "img": "img/cards/cover_fire.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Cryo Shell",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 Cryo Shell. When shot, it applies 2 Frost.",
+   "img": "img/cards/cryo_shell.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Cut Shell Load",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 2<span class=\"up\">(3)</span> Cut Shells. Cut Shells deal 25% less damage.",
+   "img": "img/cards/cut_shell_load.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Double Barrel",
+   "cost": 3,
+   "upcost": 2,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Every shell you shoot fires twice.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Dragon Load",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Load 1<span class=\"up\">(2)</span> Dragon's Breath shell. Dragon's Breath applies 5 Burn to what it hits.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Extended Mag",
+   "cost": 2,
+   "upcost": 1,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Your shotgun holds 3 more shells.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Hot Brass",
+   "cost": 1,
+   "upcost": null,
+   "type": "Power",
+   "rarity": "Rare",
+   "text": "Whenever you play a card with Rack, deal 3<span class=\"up\">(4)</span> damage to a random enemy.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Lock & Load",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Basic",
+   "text": "Add a random upgraded Load card and a random upgraded Shoot card to your hand.",
+   "img": "img/cards/lock_and_load.jpg",
+   "group": "Starter & Misc"
+  },
+  {
+   "name": "Net Shell",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 Net Shell. When shot, it applies 2 Tangled.",
+   "img": "img/cards/net_shell.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "PeaShot",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Rare",
+   "text": "Load 1 Pea Shell. Pea Shells count as peas for plant effects like Torchwood.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Piercing Shell",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 Piercing Shell. When shot, its hit ignores Block.",
+   "img": "img/cards/piercing_shell.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Quick Hands",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Power",
+   "rarity": "Common",
+   "text": "Whenever you Rack a shell, draw 1 card.",
+   "img": "img/cards/quick_hands.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Quick Shot",
+   "cost": 0,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Shoot 1 shell for 5<span class=\"up\">(8)</span> damage.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Rack",
+   "cost": 0,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Rack 1. Draw 1<span class=\"up\">(2)</span> card.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Rack Load",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Rack 1. Load 1 random special shell.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Reflexive Fire",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Until your next turn, whenever an enemy attacks you, shoot 1 shell at it for 3 damage.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Reload",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 3<span class=\"up\">(6)</span> shells.",
+   "img": "img/cards/reload.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Seed-Load",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Load 1<span class=\"up\">(2)</span> Seed Shell. When fired, plant a random Common Seedpacket.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Shoot",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Attack",
+   "rarity": "Common",
+   "text": "Spend 1 shell to deal 8 damage.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Slamfire",
+   "cost": 1,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Uncommon",
+   "text": "Spend 2 shells to deal 6<span class=\"up\">(9)</span> damage twice.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Slug Load",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Load 1<span class=\"up\">(2)</span> Slug. Slugs deal double damage.",
+   "img": "img/cards/slug_load.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Tac-Load",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 random special shell.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Taco-Load",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Load 1 Taco Shell. When fired, heal 3<span class=\"up\">(5)</span> HP.",
+   "img": "img/cards/taco_load.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Unload",
+   "cost": 2,
+   "upcost": null,
+   "type": "Attack",
+   "rarity": "Rare",
+   "text": "Spend ALL shells. Deal 6<span class=\"up\">(8)</span> damage once per shell.",
+   "img": null,
+   "group": "Shotgun"
+  },
+  {
+   "name": "Wounding Shell",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Common",
+   "text": "Load 1 Wounding Shell. When shot, it applies 1 Vulnerable.",
+   "img": "img/cards/wounding_shell.jpg",
+   "group": "Shotgun"
+  },
+  {
+   "name": "Bird Storm",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Play every Byrd and Peck card in your hand, draw pile and discard pile <span class=\"up\">Upgraded: twice</span>.",
+   "img": "img/cards/bird_storm.jpg",
+   "group": "Colorless"
+  },
+  {
+   "name": "Ice Cream Break",
+   "cost": 1,
+   "upcost": 0,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Gain 1. Draw 2 cards.",
+   "img": "img/cards/ice_cream_break.jpg",
+   "group": "Colorless"
+  },
+  {
+   "name": "PB&J Ice-cream Wall",
+   "cost": 2,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Uncommon",
+   "text": "Gain 30<span class=\"up\">(60)</span> Block. For 3 turns, keep your Block, you can't play Attacks, and only pult plants can attack.",
+   "img": "img/cards/pbj_ice_cream_wall.jpg",
+   "group": "Colorless"
+  },
+  {
+   "name": "Spider Swarm",
+   "cost": 1,
+   "upcost": null,
+   "type": "Skill",
+   "rarity": "Event",
+   "text": "Apply 2 Weak, 2 Frail and 2 Vulnerable to ALL enemies.",
+   "img": "img/cards/spider_swarm.jpg",
+   "group": "Colorless"
+  }
+ ],
+ "relics": [
+  {
+   "name": "Twiddydinkies",
+   "text": "At the start of each combat, add a random Seedpacket to your hand. It costs 0 this turn.",
+   "flavor": "Crazy Dave's Twiddydinkies!",
+   "img": null
+  },
+  {
+   "name": "Pot",
+   "text": "",
+   "flavor": "Why is there a pot on my head? BECAUSE IM CRAZZZZYYYY",
+   "img": null
+  },
+  {
+   "name": "Penny",
+   "text": "At the start of each combat, add 3 random Seedpackets to your hand. Can include replacement Seedpackets. They cost 0 this turn.",
+   "flavor": "Crazy Dave's trusty time-travelling RV.",
+   "img": null
+  },
+  {
+   "name": "Toe-Massaging Shoes",
+   "text": "Cards that give Block give 1 more.",
+   "flavor": "Your feet have never been this relaxed in a zombie apocalypse.",
+   "img": null
+  },
+  {
+   "name": "Anti-Gravity Goldfish",
+   "text": "Water plants are 20% stronger.",
+   "flavor": "It floats. Nobody knows why. Crazy Dave says it's \"aerodynamic\".",
+   "img": null
+  },
+  {
+   "name": "Flying RV",
+   "text": "At the start of each combat, add a random L.E.A.F card to your hand.",
+   "flavor": "Penny's party trick.",
+   "img": null
+  },
+  {
+   "name": "Saucepan",
+   "text": "At the start of each combat, gain 4 Plating.",
+   "flavor": "Also a hat. Mostly a hat.",
+   "img": null
+  },
+  {
+   "name": "Extended Barrel",
+   "text": "Shoot cards deal 25% more damage.",
+   "flavor": "More barrel, more boom.",
+   "img": null
+  },
+  {
+   "name": "Ammo Cache",
+   "text": "At the start of each combat, add a random shell card to your hand.",
+   "flavor": "Found under the lawn gnome.",
+   "img": null
+  },
+  {
+   "name": "Unmeltable Ice Cream Cone",
+   "text": "If you end your turn with unspent energy, gain half of it (rounded) next turn.",
+   "flavor": "Covered in dust. Not melted in the slightest.",
+   "img": "img/relics/unmeltable_ice_cream_cone.png"
+  },
+  {
+   "name": "Bag Of Icky Things",
+   "text": "At the start of your second turn each combat, draw 2 cards.",
+   "flavor": "Do not look inside. Do not reach inside.",
+   "img": "img/relics/bag_of_icky_things.png"
+  }
+ ],
+ "enchantments": [
+  {
+   "name": "Seeded",
+   "text": "The first time this card is played each combat, plant a random plant."
+  },
+  {
+   "name": "Shell Holder",
+   "text": "Whenever this card is played, load a random shell."
+  }
+ ]
+}

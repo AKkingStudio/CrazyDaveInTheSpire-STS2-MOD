@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crazy Dave in the Spire — a Slay the Spire 2 mod</title>
+<meta name="description" content="Play as Crazy Dave in Slay the Spire 2: plant Seedpackets, build wacky Engineering gadgets and fire a shotgun full of tacos.">
+<link rel="icon" href="img/misc/combat_dave.png">
+<style>
+:root{
+  --grass:#5fae3a; --grass-dk:#2f6b1f; --soil:#5a3b22; --soil-dk:#3b2614;
+  --sun:#ffd23f; --sun-dk:#e8a400; --sky:#bfe8ff; --paper:#fff8e6; --ink:#2b1d10;
+  --common:#9aa3ad; --uncommon:#3d9be0; --rare:#e0a72a; --token:#b07ad9; --basic:#7c6a58;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
+a{color:var(--grass-dk)}
+h1,h2,h3{font-family:"Arial Black","Trebuchet MS",sans-serif;letter-spacing:.5px;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--soil-dk);box-shadow:0 3px 0 #0003}
+nav .wrap{display:flex;gap:6px;align-items:center;min-height:54px;flex-wrap:wrap}
+nav .brand{color:var(--sun);font-weight:900;margin-right:auto;text-decoration:none;font-family:"Arial Black",sans-serif}
+nav a.l{color:#f5e6c8;text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:700}
+nav a.l:hover{background:#ffffff1a}
+
+/* hero */
+.hero{background:linear-gradient(var(--sky),#e9f7ff 70%);position:relative;overflow:hidden;border-bottom:18px solid var(--grass)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40px;background:repeating-linear-gradient(90deg,var(--grass) 0 24px,var(--grass-dk) 24px 48px);opacity:.35}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding:60px 20px 70px}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.02;color:var(--soil-dk);text-shadow:3px 3px 0 var(--sun)}
+.hero p.tag{font-size:1.25rem;margin:18px 0 26px;max-width:36ch}
+.hero img{width:100%;max-width:420px;justify-self:center;filter:drop-shadow(0 10px 0 #0002);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-1deg)}}
+.sunbadge{position:absolute;top:30px;left:48%;width:110px;height:110px;border-radius:50%;background:radial-gradient(var(--sun),var(--sun-dk));box-shadow:0 0 50px var(--sun);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:900;text-decoration:none;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);margin:0 10px 10px 0;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+.btn.sun{background:var(--sun);color:var(--ink)}
+.btn.leaf{background:var(--grass);color:#fff}
+
+section{padding:64px 0}
+section h2{font-size:2.1rem;margin-bottom:8px;color:var(--soil-dk)}
+section .lead{margin:0 0 28px;font-size:1.1rem;max-width:70ch}
+
+/* stats strip */
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.stat{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:10px 16px;font-weight:800;box-shadow:0 4px 0 var(--ink)}
+.stat b{font-size:1.5rem;color:var(--grass-dk);display:block;line-height:1}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.pillar{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:22px;box-shadow:0 6px 0 var(--ink)}
+.pillar .ico{font-size:2.4rem}
+.pillar h3{margin:8px 0}
+.soil{background:var(--soil);color:#f7ead2}
+.soil h2{color:var(--sun)}
+.soil a{color:var(--sun)}
+
+/* card library */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center}
+.chip{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:6px 14px;font-weight:800;cursor:pointer;font:inherit;font-weight:800}
+.chip[aria-pressed="true"]{background:var(--sun)}
+.filters input{flex:1;min-width:200px;padding:9px 14px;border-radius:999px;border:2px solid var(--ink);font:inherit}
+.count{font-weight:800;opacity:.7;margin:6px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:0 5px 0 var(--ink);display:flex;flex-direction:column;position:relative}
+.card .art{aspect-ratio:250/190;background:#d8ecc9 center/cover;display:grid;place-items:center;font-size:3rem;border-bottom:3px solid var(--ink)}
+.card .cost{position:absolute;top:8px;left:8px;width:40px;height:40px;border-radius:50%;background:radial-gradient(var(--sun),var(--sun-dk));border:3px solid var(--ink);display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+.card .cost small{position:absolute;bottom:-14px;font-size:.65rem;background:var(--grass);color:#fff;border-radius:6px;padding:0 4px;border:2px solid var(--ink)}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:1.02rem;font-family:"Trebuchet MS",sans-serif;font-weight:900}
+.meta{display:flex;gap:6px;flex-wrap:wrap}
+.pill{font-size:.72rem;font-weight:900;text-transform:uppercase;padding:2px 8px;border-radius:6px;color:#fff;background:var(--common)}
+.pill.Uncommon{background:var(--uncommon)}.pill.Rare{background:var(--rare)}.pill.Token{background:var(--token)}.pill.Basic{background:var(--basic)}
+.pill.t{background:var(--ink)}
+.card p{margin:0;font-size:.92rem}
+.up{color:var(--grass-dk);font-weight:800;margin-left:3px}
+.legend{font-size:.9rem;margin:-14px 0 18px}
+.legend .up{margin:0}
+
+/* relics */
+.relics{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.relic{display:flex;gap:14px;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:14px;box-shadow:0 5px 0 var(--ink);color:var(--ink)}
+.relic .ri{flex:0 0 64px;height:64px;border-radius:12px;background:#f3e3bf center/contain no-repeat;display:grid;place-items:center;font-size:2rem}
+.relic h3{font-size:1rem;font-family:"Trebuchet MS",sans-serif;font-weight:900}
+.relic p{margin:2px 0;font-size:.92rem}
+.relic i{opacity:.7;font-size:.85rem}
+
+/* enemies */
+.enemies{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.enemy{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:14px;text-align:center;box-shadow:0 5px 0 var(--ink)}
+.enemy img{height:150px;max-width:100%;object-fit:contain}
+.enemy h3{font-size:1rem;margin-top:6px;font-family:"Trebuchet MS",sans-serif;font-weight:900}
+.enemy p{margin:4px 0 0;font-size:.88rem}
+
+/* install */
+ol.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:14px;max-width:760px}
+ol.steps li{counter-increment:s;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:14px 16px 14px 62px;position:relative;box-shadow:0 4px 0 var(--ink);color:var(--ink)}
+ol.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font-weight:900}
+code{background:#0001;padding:1px 6px;border-radius:5px}
+footer{background:var(--soil-dk);color:#d9c6a4;padding:30px 0;font-size:.9rem}
+footer a{color:var(--sun)}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:40px}.sunbadge{width:70px;height:70px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">🌻 Crazy Dave in the Spire</a>
+  <a class="l" href="#features">Features</a>
+  <a class="l" href="#cards">Cards</a>
+  <a class="l" href="#relics">Relics</a>
+  <a class="l" href="#enemies">Enemies</a>
+  <a class="l" href="#install">Install</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="sunbadge" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <h1>Crazy Dave<br>in the Spire</h1>
+      <p class="tag">A new character for <b>Slay the Spire 2</b>. Plant your Seedpackets, build ridiculous gadgets, and load a shotgun with tacos. Because he's CRAAAAZY!</p>
+      <a class="btn sun" href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases">⬇ Download</a>
+      <a class="btn leaf" href="#cards">Browse the cards</a>
+      <div class="stats" id="stats"></div>
+    </div>
+    <img src="img/misc/combat_dave.png" alt="Crazy Dave, with a pot on his head">
+  </div>
+</header>
+
+<section id="features"><div class="wrap">
+  <h2>Three ways to play Dave</h2>
+  <p class="lead">Dave starts with 80 HP, 99 Gold, and a pot on his head. His deck mixes three kinds of cards:</p>
+  <div class="pillars">
+    <div class="pillar"><div class="ico">🌱</div><h3>Seedpackets</h3>
+      <p>Plant Peashooters, Sunflowers, Wall-Nuts, Chompers and 40+ more. Each plant sits on Dave and acts by itself every turn. Plants ignore your Strength, but they <i>do</i> hit harder on Vulnerable enemies. Freeze enemies solid with Frost, boost plants with Flower Pots, and pass the Sun around for extra energy.</p></div>
+    <div class="pillar"><div class="ico">🔧</div><h3>Engineering</h3>
+      <p>Dave's inventions: Melon Mortar Strikes, a Life-Size T-Rex That Breathes Fire, Zombie Punch Gloves, and Flower-Bot, a robot buddy who takes hits for you. Most of these cards make your garden stronger.</p></div>
+    <div class="pillar"><div class="ico">💥</div><h3>Shotgun</h3>
+      <p>Load shells, then Shoot. The oldest shell fires first. Birdshot hits everyone, Slugs hit twice as hard, Taco shells... are tacos. Rack to clear old shells and keep the special ones coming.</p></div>
+  </div>
+</div></section>
+
+<section id="cards" style="background:#eef7e6"><div class="wrap">
+  <h2>Card library</h2>
+  <p class="lead">Every card in the mod. Search, or tap a filter.</p>
+  <p class="legend"><span class="up">Green text</span> = what changes when the card is upgraded.</p>
+  <div class="filters" id="groupF"></div>
+  <div class="filters" id="rarF"></div>
+  <div class="filters"><input id="q" type="search" placeholder="Search cards… (try “frost” or “squash”)"></div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="relics" class="soil"><div class="wrap">
+  <h2>Relics &amp; enchantments</h2>
+  <p class="lead">Dave's starting relic is the Pot. Here's the rest of his collection.</p>
+  <div class="relics" id="relicGrid"></div>
+</div></section>
+
+<section id="enemies"><div class="wrap">
+  <h2>New enemies &amp; events</h2>
+  <p class="lead">These elites and events can show up in any run, whatever character you play.</p>
+  <div class="enemies">
+    <div class="enemy"><img src="img/misc/gargantuar.png" alt=""><h3>Gargantuar</h3><p>Act 1 elite. Swings a telephone pole, and throws an Imp at you once he's hurt.</p></div>
+    <div class="enemy"><img src="img/misc/gargantuar_prime.png" alt=""><h3>Gargantuar Prime</h3><p>Act 2 elite. Fires a laser that burns, and launches a Bug Bot Imp.</p></div>
+    <div class="enemy"><img src="img/misc/reginald.png" alt=""><h3>Reginald</h3><p>Act 1 elite. Throws a disco party with Backup Dancers on every side.</p></div>
+    <div class="enemy"><img src="img/misc/nigel.png" alt=""><h3>The Manor</h3><p>An event: take an ice cream that never melts, or ride the elevator and fight Nigel, FrogPantz and Tugboat for loot.</p></div>
+    <div class="enemy"><div style="height:150px;display:grid;place-items:center;font-size:5rem">🕷️</div><h3>Eightball's Spider Shop</h3><p>An event: buy a Spider Swarm card, or buy everything and get the Bag Of Icky Things too.</p></div>
+  </div>
+</div></section>
+
+<section id="install" class="soil"><div class="wrap">
+  <h2>How to install</h2>
+  <ol class="steps">
+    <li>Install <b>BaseLib</b>, the modding library this mod needs. Get it from the same place you got your other Slay the Spire 2 mods.</li>
+    <li>Download the latest <b>CrazyDaveSTS2Mod</b> release from the <a href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases">Releases page</a>.</li>
+    <li>Unzip it into your game's <code>mods</code> folder (Steam → right-click Slay the Spire 2 → Manage → Browse local files).</li>
+    <li>Start the game, turn mods on, and pick <b>Crazy Dave</b> on the character screen. Let's go!</li>
+  </ol>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Crazy Dave in the Spire is a free fan mod by <a href="https://github.com/AKkingStudio">AKkingStudio</a>. It is not affiliated with Mega Crit, PopCap or Electronic Arts. Plants vs. Zombies and its characters belong to PopCap/EA, and Slay the Spire belongs to Mega Crit.</p>
+</div></footer>
+
+<script>
+const ICON={Attack:"⚔️",Skill:"🛡️",Power:"🌱",Curse:"💀"};
+const RAR=["All","Basic","Common","Uncommon","Rare","Token"];
+let DATA, group="All", rar="All";
+function chips(el, list, get, set){
+  el.innerHTML=""; list.forEach(v=>{const b=document.createElement("button");b.className="chip";b.textContent=v;
+    b.setAttribute("aria-pressed",get()===v);b.onclick=()=>{set(v);chips(el,list,get,set);render()};el.appendChild(b)});
+}
+function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+function render(){
+  const q=document.getElementById("q").value.toLowerCase().trim();
+  const list=DATA.cards.filter(c=>(group==="All"||c.group===group)&&(rar==="All"||c.rarity===rar)
+    &&(!q||(c.name+" "+c.text.replace(/<[^>]+>/g,"")).toLowerCase().includes(q)));
+  document.getElementById("count").textContent=list.length+" card"+(list.length===1?"":"s");
+  document.getElementById("grid").innerHTML=list.map(c=>`
+    <article class="card">
+      <div class="art" ${c.img?`style="background-image:url('${c.img}')"`:""}>${c.img?"":ICON[c.type]||"🃏"}</div>
+      <div class="cost">${c.cost}${c.upcost!==null&&c.upcost!==undefined?`<small>${c.upcost}</small>`:""}</div>
+      <div class="body"><h3>${esc(c.name)}</h3>
+        <div class="meta"><span class="pill ${c.rarity}">${c.rarity}</span><span class="pill t">${c.type}</span></div>
+        <p>${c.text}</p></div>
+    </article>`).join("");
+}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  DATA=d;
+  const groups=["All",...new Set(d.cards.map(c=>c.group))];
+  chips(document.getElementById("groupF"),groups,()=>group,v=>group=v);
+  chips(document.getElementById("rarF"),RAR,()=>rar,v=>rar=v);
+  document.getElementById("q").oninput=render;
+  document.getElementById("stats").innerHTML=
+    `<div class="stat"><b>${d.cards.length}</b>cards</div><div class="stat"><b>${d.cards.filter(c=>c.group==="Seedpackets").length}</b>plants</div><div class="stat"><b>${d.relics.length}</b>relics</div><div class="stat"><b>4</b>elite fights</div>`;
+  render();
+  document.getElementById("relicGrid").innerHTML=
+    d.relics.map(r=>`<div class="relic"><div class="ri" ${r.img?`style="background-image:url('${r.img}')"`:""}>${r.img?"":"🏺"}</div>
+      <div><h3>${esc(r.name)}</h3><p>${esc(r.text||"Dave's starting relic.")}</p>${r.flavor?`<i>${esc(r.flavor)}</i>`:""}</div></div>`).join("")+
+    d.enchantments.map(e=>`<div class="relic"><div class="ri">✨</div><div><h3>${esc(e.name)} <span class="pill Token">Enchantment</span></h3><p>${esc(e.text)}</p></div></div>`).join("");
+});
+</script>
+</body>
+</html>
