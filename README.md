@@ -21,5 +21,15 @@ A **Slay the Spire 2** mod that adds **Crazy Dave** from Plants vs. Zombies as a
 4. Start the game, turn mods on and pick Crazy Dave.
 
 ## Credits
+Much of the card art comes from the **Plants vs. Zombies** comics published by **Dark Horse Comics**. Please support their creators:
+- **Paul Tobin**: writer
+- **Ron Chan**: original artist (pencils, inks, covers)
+- **Jacob Chabot** and **Andie Tong**: artists
+- **Matthew J. Rainwater**: colorist
+- **Steve Dutro**: letterer
+
+Also thanks to **[@fido_dido_4](https://www.instagram.com/fido_dido_4/)**, an artist whose work is used in this mod.
+
+All art belongs to its creators and is used in a free, non-commercial fan mod.
 A free fan mod by AKkingStudio. Not affiliated with Mega Crit, PopCap or Electronic Arts.
 Plants vs. Zombies and its characters belong to PopCap/EA. Slay the Spire belongs to Mega Crit.
