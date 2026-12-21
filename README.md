@@ -28,6 +28,14 @@ Much of the card art comes from the **Plants vs. Zombies** comics published by *
 - **Matthew J. Rainwater**: colorist
 - **Steve Dutro**: letterer
 
+The plant, zombie and Crazy Dave sprites come from the **Plants vs. Zombies** games by **PopCap Games**:
+- **George Fan**: creator and designer (and the voice of Crazy Dave)
+- **Rich Werner**: lead artist of the original game
+- **Matt Holmberg** (UI art) and **Enrique Corts** (background art)
+- **Laura Shigihara**: music and sound
+- **Tod Semple** (programming) and **Stephen Notley** (writing)
+- Every artist, animator and designer at PopCap Games and EA who worked on the later Plants vs. Zombies games
+
 Also thanks to **[@fido_dido_4](https://www.instagram.com/fido_dido_4/)**, an artist whose work is used in this mod.
 
 All art belongs to its creators and is used in a free, non-commercial fan mod.
