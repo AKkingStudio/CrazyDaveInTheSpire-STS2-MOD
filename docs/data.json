@@ -285,7 +285,7 @@
    "cost": 1,
    "upcost": 0,
    "type": "Power",
-   "rarity": "// energy cost (Seed Packets are always Power cards",
+   "rarity": "Common",
    "text": "Plant a Peashooter. At the end of your turn, it deals 3 damage to a random enemy.",
    "img": "img/cards/peashooter_seed_packet.jpg",
    "group": "Seedpackets"
@@ -476,7 +476,7 @@
    "upcost": null,
    "type": "Power",
    "rarity": "Common",
-   "text": "Plant a Sunflower. At the start of every other turn <span class=\"up\">Upgraded: each turn</span>, gain 1.",
+   "text": "Plant a Sunflower. At the start of every other turn <span class=\"up\">Upgraded: each turn</span>, gain 1 Energy.",
    "img": "img/cards/sunflower_seed_packet.jpg",
    "group": "Seedpackets"
   },
@@ -536,7 +536,7 @@
    "upcost": null,
    "type": "Power",
    "rarity": "Rare",
-   "text": "Can only be played if you have a Sunflower. Replace a Sunflower with a Twin Sunflower: at the start of your turn, gain 2<span class=\"up\">(3)</span>.",
+   "text": "Can only be played if you have a Sunflower. Replace a Sunflower with a Twin Sunflower: at the start of your turn, gain 2<span class=\"up\">(3)</span> Energy.",
    "img": "img/cards/twin_sunflower_seed_packet.jpg",
    "group": "Seedpackets"
   },
@@ -1036,7 +1036,7 @@
    "upcost": null,
    "type": "Skill",
    "rarity": "Token",
-   "text": "Gain 1<span class=\"up\">(2)</span>.",
+   "text": "Gain 1<span class=\"up\">(2)</span> Energy.",
    "img": "img/cards/sun.jpg",
    "group": "Engineering"
   },
@@ -1486,7 +1486,7 @@
    "upcost": 0,
    "type": "Skill",
    "rarity": "Uncommon",
-   "text": "Gain 1. Draw 2 cards.",
+   "text": "Gain 1 Energy. Draw 2 cards.",
    "img": "img/cards/ice_cream_break.jpg",
    "group": "Colorless"
   },
