@@ -100,6 +100,12 @@ section .lead{margin:0 0 28px;font-size:1.1rem;max-width:70ch}
 ol.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:14px;max-width:760px}
 ol.steps li{counter-increment:s;background:#fff;border:3px solid var(--ink);border-radius:14px;padding:14px 16px 14px 62px;position:relative;box-shadow:0 4px 0 var(--ink);color:var(--ink)}
 ol.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font-weight:900}
+/* feedback */
+#fb{display:grid;gap:14px;max-width:620px;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:18px;padding:22px;box-shadow:0 6px 0 var(--ink)}
+#fb label{display:grid;gap:5px;font-weight:900}
+#fb input,#fb select,#fb textarea{font:inherit;padding:9px 12px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink);width:100%}
+#fb textarea{min-height:140px;resize:vertical}
+#fb button{font:inherit;font-weight:900;cursor:pointer;justify-self:start;margin:0 0 5px}
 code{background:#0001;padding:1px 6px;border-radius:5px}
 footer{background:var(--soil-dk);color:#d9c6a4;padding:30px 0;font-size:.9rem}
 footer a{color:var(--sun)}
@@ -115,6 +121,7 @@ footer a{color:var(--sun)}
   <a class="l" href="#enemies">Enemies</a>
   <a class="l" href="#install">Install</a>
   <a class="l" href="#credits">Credits</a>
+  <a class="l" href="#feedback">Feedback</a>
 </div></nav>
 
 <header class="hero" id="top">
@@ -206,11 +213,30 @@ footer a{color:var(--sun)}
   <p style="margin-top:22px">Plants vs. Zombies and its characters belong to PopCap Games / Electronic Arts. The comics are published by Dark Horse Comics. Slay the Spire belongs to Mega Crit. All art belongs to its creators and is used here with love in a free, non-commercial fan mod.</p>
 </div></section>
 
+<section id="feedback" class="soil"><div class="wrap">
+  <h2>Feedback</h2>
+  <p class="lead">Found a bug or got an idea? Fill this in and press <b>Send feedback</b>. GitHub opens with your message already typed: press its green <b>Create</b> button to post it.</p>
+  <form id="fb">
+    <label>Type<select name="type"><option>Bug</option><option>Balance</option><option>Idea</option><option>Other</option></select></label>
+    <label>Short summary<input name="summary" required maxlength="100" placeholder="Shotgun did not reload"></label>
+    <label>Details<textarea name="details" required maxlength="3000" placeholder="What happened? Which card, relic or fight?"></textarea></label>
+    <button class="btn sun" type="submit">Send feedback</button>
+  </form>
+  <p>You need a free GitHub account to post. Posts are public, so leave out personal details.</p>
+</div></section>
+
 <footer><div class="wrap">
   <p>Crazy Dave in the Spire is a free fan mod by <a href="https://github.com/AKkingStudio">AKkingStudio</a>. It is not affiliated with Mega Crit, PopCap or Electronic Arts. Plants vs. Zombies and its characters belong to PopCap/EA, and Slay the Spire belongs to Mega Crit.</p>
 </div></footer>
 
 <script>
+document.getElementById("fb").addEventListener("submit",e=>{
+  e.preventDefault();
+  const f=e.target.elements;
+  const url="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/issues/new?title="+
+    encodeURIComponent("["+f.type.value+"] "+f.summary.value)+"&body="+encodeURIComponent(f.details.value);
+  if(!window.open(url,"_blank")) location.href=url;
+});
 const ICON={Attack:"⚔️",Skill:"🛡️",Power:"🌱",Curse:"💀"};
 const RAR=["All","Basic","Common","Uncommon","Rare","Token"];
 let DATA, group="All", rar="All";
