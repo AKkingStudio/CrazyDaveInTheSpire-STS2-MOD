@@ -25,6 +25,7 @@ nav .wrap{display:flex;gap:6px;align-items:center;min-height:54px;flex-wrap:wrap
 nav .brand{color:var(--sun);font-weight:900;margin-right:auto;text-decoration:none;font-family:"Arial Black",sans-serif}
 nav a.l{color:#f5e6c8;text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:700}
 nav a.l:hover{background:#ffffff1a}
+nav select{font:inherit;font-weight:700;border-radius:8px;padding:4px 8px;border:2px solid var(--sun);background:#fff;color:var(--ink)}
 
 /* hero */
 .hero{background:linear-gradient(var(--sky),#e9f7ff 70%);position:relative;overflow:hidden;border-bottom:18px solid var(--grass)}
@@ -115,25 +116,26 @@ footer a{color:var(--sun)}
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#top">🌻 Crazy Dave in the Spire</a>
-  <a class="l" href="#features">Features</a>
-  <a class="l" href="#cards">Cards</a>
-  <a class="l" href="#relics">Relics</a>
-  <a class="l" href="#enemies">Enemies</a>
-  <a class="l" href="#install">Install</a>
-  <a class="l" href="#credits">Credits</a>
-  <a class="l" href="#feedback">Feedback</a>
-  <a class="l" href="https://discord.gg/pUXFAeawgP" target="_blank" rel="noopener">Discord</a>
+  <a class="l" href="#features" data-i="0">Features</a>
+  <a class="l" href="#cards" data-i="1">Cards</a>
+  <a class="l" href="#relics" data-i="2">Relics</a>
+  <a class="l" href="#enemies" data-i="3">Enemies</a>
+  <a class="l" href="#install" data-i="4">Install</a>
+  <a class="l" href="#credits" data-i="5">Credits</a>
+  <a class="l" href="#feedback" data-i="6">Feedback</a>
+  <a class="l" href="https://discord.gg/pUXFAeawgP" target="_blank" rel="noopener" data-i="7">Discord</a>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="es">Español</option><option value="zh">中文</option><option value="ja">日本語</option></select>
 </div></nav>
 
 <header class="hero" id="top">
   <div class="sunbadge" aria-hidden="true"></div>
   <div class="wrap">
     <div>
-      <h1>Crazy Dave<br>in the Spire</h1>
-      <p class="tag">A new character for <b>Slay the Spire 2</b>. Plant your Seedpackets, build ridiculous gadgets, and load a shotgun with tacos. Because he's CRAAAAZY!</p>
-      <a class="btn sun" href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases">⬇ Download</a>
-      <a class="btn leaf" href="#cards">Browse the cards</a>
-      <a class="btn" style="background:#5865f2;color:#fff" href="https://discord.gg/pUXFAeawgP" target="_blank" rel="noopener">💬 Join the Discord</a>
+      <h1 data-i="11">Crazy Dave<br>in the Spire</h1>
+      <p class="tag" data-i="39">A new character for <b>Slay the Spire 2</b>. Plant your Seedpackets, build ridiculous gadgets, and load a shotgun with tacos. Because he's CRAAAAZY!</p>
+      <a class="btn sun" href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases" data-i="8">⬇ Download</a>
+      <a class="btn leaf" href="#cards" data-i="9">Browse the cards</a>
+      <a class="btn" style="background:#5865f2;color:#fff" href="https://discord.gg/pUXFAeawgP" target="_blank" rel="noopener" data-i="10">💬 Join the Discord</a>
       <div class="stats" id="stats"></div>
     </div>
     <img src="img/misc/combat_dave.png" alt="Crazy Dave, with a pot on his head">
@@ -141,22 +143,22 @@ footer a{color:var(--sun)}
 </header>
 
 <section id="features"><div class="wrap">
-  <h2>Three ways to play Dave</h2>
-  <p class="lead">Dave starts with 80 HP, 99 Gold, and a pot on his head. His deck mixes three kinds of cards:</p>
+  <h2 data-i="12">Three ways to play Dave</h2>
+  <p class="lead" data-i="40">Dave starts with 80 HP, 99 Gold, and a pot on his head. His deck mixes three kinds of cards:</p>
   <div class="pillars">
-    <div class="pillar"><div class="ico">🌱</div><h3>Seedpackets</h3>
-      <p>Plant Peashooters, Sunflowers, Wall-Nuts, Chompers and 40+ more. Each plant sits on Dave and acts by itself every turn. Plants ignore your Strength, but they <i>do</i> hit harder on Vulnerable enemies. Freeze enemies solid with Frost, boost plants with Flower Pots, and pass the Sun around for extra energy.</p></div>
-    <div class="pillar"><div class="ico">🔧</div><h3>Engineering</h3>
-      <p>Dave's inventions: Melon Mortar Strikes, a Life-Size T-Rex That Breathes Fire, Zombie Punch Gloves, and Flower-Bot, a robot buddy who takes hits for you. Most of these cards make your garden stronger.</p></div>
-    <div class="pillar"><div class="ico">💥</div><h3>Shotgun</h3>
-      <p>Load shells, then Shoot. The oldest shell fires first. Birdshot hits everyone, Slugs hit twice as hard, Taco shells... are tacos. Rack to clear old shells and keep the special ones coming.</p></div>
+    <div class="pillar"><div class="ico">🌱</div><h3 data-i="19">Seedpackets</h3>
+      <p data-i="41">Plant Peashooters, Sunflowers, Wall-Nuts, Chompers and 40+ more. Each plant sits on Dave and acts by itself every turn. Plants ignore your Strength, but they <i>do</i> hit harder on Vulnerable enemies. Freeze enemies solid with Frost, boost plants with Flower Pots, and pass the Sun around for extra energy.</p></div>
+    <div class="pillar"><div class="ico">🔧</div><h3 data-i="20">Engineering</h3>
+      <p data-i="42">Dave's inventions: Melon Mortar Strikes, a Life-Size T-Rex That Breathes Fire, Zombie Punch Gloves, and Flower-Bot, a robot buddy who takes hits for you. Most of these cards make your garden stronger.</p></div>
+    <div class="pillar"><div class="ico">💥</div><h3 data-i="21">Shotgun</h3>
+      <p data-i="43">Load shells, then Shoot. The oldest shell fires first. Birdshot hits everyone, Slugs hit twice as hard, Taco shells... are tacos. Rack to clear old shells and keep the special ones coming.</p></div>
   </div>
 </div></section>
 
 <section id="cards" style="background:#eef7e6"><div class="wrap">
-  <h2>Card library</h2>
-  <p class="lead">Every card in the mod. Search, or tap a filter.</p>
-  <p class="legend"><span class="up">Green text</span> = what changes when the card is upgraded.</p>
+  <h2 data-i="13">Card library</h2>
+  <p class="lead" data-i="44">Every card in the mod. Search, or tap a filter.</p>
+  <p class="legend" data-i="45"><span class="up">Green text</span> = what changes when the card is upgraded.</p>
   <div class="filters" id="groupF"></div>
   <div class="filters" id="rarF"></div>
   <div class="filters"><input id="q" type="search" placeholder="Search cards… (try “frost” or “squash”)"></div>
@@ -165,70 +167,70 @@ footer a{color:var(--sun)}
 </div></section>
 
 <section id="relics" class="soil"><div class="wrap">
-  <h2>Relics &amp; enchantments</h2>
-  <p class="lead">Dave's starting relic is the Pot. Here's the rest of his collection.</p>
+  <h2 data-i="14">Relics &amp; enchantments</h2>
+  <p class="lead" data-i="46">Dave's starting relic is the Pot. Here's the rest of his collection.</p>
   <div class="relics" id="relicGrid"></div>
 </div></section>
 
 <section id="enemies"><div class="wrap">
-  <h2>New enemies &amp; events</h2>
-  <p class="lead">These elites and events can show up in any run, whatever character you play.</p>
+  <h2 data-i="15">New enemies &amp; events</h2>
+  <p class="lead" data-i="47">These elites and events can show up in any run, whatever character you play.</p>
   <div class="enemies">
-    <div class="enemy"><img src="img/misc/gargantuar.png" alt=""><h3>Gargantuar</h3><p>Act 1 elite. Swings a telephone pole, and throws an Imp at you once he's hurt.</p></div>
-    <div class="enemy"><img src="img/misc/gargantuar_prime.png" alt=""><h3>Gargantuar Prime</h3><p>Act 2 elite. Fires a laser that burns, and launches a Bug Bot Imp.</p></div>
-    <div class="enemy"><img src="img/misc/reginald.png" alt=""><h3>Reginald</h3><p>Act 1 elite. Throws a disco party with Backup Dancers on every side.</p></div>
-    <div class="enemy"><img src="img/misc/nigel.png" alt=""><h3>The Manor</h3><p>An event: take an ice cream that never melts, or ride the elevator and fight Nigel, FrogPantz and Tugboat for loot.</p></div>
-    <div class="enemy"><div style="height:150px;display:grid;place-items:center;font-size:5rem">🕷️</div><h3>Eightball's Spider Shop</h3><p>An event: buy a Spider Swarm card, or buy everything and get the Bag Of Icky Things too.</p></div>
+    <div class="enemy"><img src="img/misc/gargantuar.png" alt=""><h3 data-i="22">Gargantuar</h3><p data-i="48">Act 1 elite. Swings a telephone pole, and throws an Imp at you once he's hurt.</p></div>
+    <div class="enemy"><img src="img/misc/gargantuar_prime.png" alt=""><h3 data-i="23">Gargantuar Prime</h3><p data-i="49">Act 2 elite. Fires a laser that burns, and launches a Bug Bot Imp.</p></div>
+    <div class="enemy"><img src="img/misc/reginald.png" alt=""><h3 data-i="24">Reginald</h3><p data-i="50">Act 1 elite. Throws a disco party with Backup Dancers on every side.</p></div>
+    <div class="enemy"><img src="img/misc/nigel.png" alt=""><h3 data-i="25">The Manor</h3><p data-i="51">An event: take an ice cream that never melts, or ride the elevator and fight Nigel, FrogPantz and Tugboat for loot.</p></div>
+    <div class="enemy"><div style="height:150px;display:grid;place-items:center;font-size:5rem">🕷️</div><h3 data-i="26">Eightball's Spider Shop</h3><p data-i="52">An event: buy a Spider Swarm card, or buy everything and get the Bag Of Icky Things too.</p></div>
   </div>
 </div></section>
 
 <section id="install" class="soil"><div class="wrap">
-  <h2>How to install</h2>
+  <h2 data-i="16">How to install</h2>
   <ol class="steps">
-    <li>Install <b>BaseLib</b>, the modding library this mod needs. Get it from the same place you got your other Slay the Spire 2 mods.</li>
-    <li>Download the latest <b>CrazyDaveSTS2Mod</b> release from the <a href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases">Releases page</a>.</li>
-    <li>Unzip it into your game's <code>mods</code> folder (Steam → right-click Slay the Spire 2 → Manage → Browse local files).</li>
-    <li>Start the game, turn mods on, and pick <b>Crazy Dave</b> on the character screen. Let's go!</li>
+    <li data-i="71">Install <b>BaseLib</b>, the modding library this mod needs. Get it from the same place you got your other Slay the Spire 2 mods.</li>
+    <li data-i="72">Download the latest <b>CrazyDaveSTS2Mod</b> release from the <a href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases">Releases page</a>.</li>
+    <li data-i="73">Unzip it into your game's <code>mods</code> folder (Steam → right-click Slay the Spire 2 → Manage → Browse local files).</li>
+    <li data-i="74">Start the game, turn mods on, and pick <b>Crazy Dave</b> on the character screen. Let's go!</li>
   </ol>
 </div></section>
 
 <section id="credits"><div class="wrap">
-  <h2>Credits</h2>
-  <p class="lead">Much of the card art comes from the <b>Plants vs. Zombies</b> comics published by <a href="https://www.darkhorse.com">Dark Horse Comics</a>. Please support the people who made them:</p>
+  <h2 data-i="17">Credits</h2>
+  <p class="lead" data-i="53">Much of the card art comes from the <b>Plants vs. Zombies</b> comics published by <a href="https://www.darkhorse.com">Dark Horse Comics</a>. Please support the people who made them:</p>
   <div class="pillars">
-    <div class="pillar"><div class="ico">✍️</div><h3>Paul Tobin</h3><p>Writer of the Plants vs. Zombies comics.</p></div>
-    <div class="pillar"><div class="ico">🎨</div><h3>Ron Chan</h3><p>Original artist (pencils, inks and covers) of the Plants vs. Zombies comics.</p></div>
-    <div class="pillar"><div class="ico">🎨</div><h3>Jacob Chabot &amp; Andie Tong</h3><p>Artists on Plants vs. Zombies comics, including Garden Warfare.</p></div>
-    <div class="pillar"><div class="ico">🖌️</div><h3>Matthew J. Rainwater</h3><p>Colorist of the Plants vs. Zombies comics.</p></div>
-    <div class="pillar"><div class="ico">🔤</div><h3>Steve Dutro</h3><p>Letterer of the Plants vs. Zombies comics.</p></div>
-    <div class="pillar"><div class="ico">⭐</div><h3><a href="https://www.instagram.com/fido_dido_4/">@fido_dido_4</a></h3><p>Artist whose work is used in this mod. Go check out their Instagram!</p></div>
+    <div class="pillar"><div class="ico">✍️</div><h3 data-i="27">Paul Tobin</h3><p data-i="54">Writer of the Plants vs. Zombies comics.</p></div>
+    <div class="pillar"><div class="ico">🎨</div><h3 data-i="28">Ron Chan</h3><p data-i="55">Original artist (pencils, inks and covers) of the Plants vs. Zombies comics.</p></div>
+    <div class="pillar"><div class="ico">🎨</div><h3 data-i="29">Jacob Chabot &amp; Andie Tong</h3><p data-i="56">Artists on Plants vs. Zombies comics, including Garden Warfare.</p></div>
+    <div class="pillar"><div class="ico">🖌️</div><h3 data-i="30">Matthew J. Rainwater</h3><p data-i="57">Colorist of the Plants vs. Zombies comics.</p></div>
+    <div class="pillar"><div class="ico">🔤</div><h3 data-i="31">Steve Dutro</h3><p data-i="58">Letterer of the Plants vs. Zombies comics.</p></div>
+    <div class="pillar"><div class="ico">⭐</div><h3 data-i="32"><a href="https://www.instagram.com/fido_dido_4/">@fido_dido_4</a></h3><p data-i="59">Artist whose work is used in this mod. Go check out their Instagram!</p></div>
   </div>
-  <p class="lead" style="margin-top:34px">The plant, zombie and Crazy Dave sprites come from the <b>Plants vs. Zombies</b> games by <b>PopCap Games</b>. Thank you to the team behind the original game:</p>
+  <p class="lead" style="margin-top:34px" data-i="60">The plant, zombie and Crazy Dave sprites come from the <b>Plants vs. Zombies</b> games by <b>PopCap Games</b>. Thank you to the team behind the original game:</p>
   <div class="pillars">
-    <div class="pillar"><div class="ico">💡</div><h3>George Fan</h3><p>Creator and designer of Plants vs. Zombies. He also voiced Crazy Dave.</p></div>
-    <div class="pillar"><div class="ico">🌻</div><h3>Rich Werner</h3><p>Lead artist of the original Plants vs. Zombies, who drew the plants, zombies and Crazy Dave.</p></div>
-    <div class="pillar"><div class="ico">🖼️</div><h3>Matt Holmberg &amp; Enrique Corts</h3><p>UI art and background art on the original game.</p></div>
-    <div class="pillar"><div class="ico">🎵</div><h3>Laura Shigihara</h3><p>Composer and sound for the original game.</p></div>
-    <div class="pillar"><div class="ico">💻</div><h3>Tod Semple &amp; Stephen Notley</h3><p>Programmer and writer of the original game.</p></div>
-    <div class="pillar"><div class="ico">🏢</div><h3>PopCap Games &amp; EA</h3><p>Every artist, animator and designer at PopCap and EA who worked on Plants vs. Zombies 2, Heroes and Garden Warfare.</p></div>
+    <div class="pillar"><div class="ico">💡</div><h3 data-i="33">George Fan</h3><p data-i="61">Creator and designer of Plants vs. Zombies. He also voiced Crazy Dave.</p></div>
+    <div class="pillar"><div class="ico">🌻</div><h3 data-i="34">Rich Werner</h3><p data-i="62">Lead artist of the original Plants vs. Zombies, who drew the plants, zombies and Crazy Dave.</p></div>
+    <div class="pillar"><div class="ico">🖼️</div><h3 data-i="35">Matt Holmberg &amp; Enrique Corts</h3><p data-i="63">UI art and background art on the original game.</p></div>
+    <div class="pillar"><div class="ico">🎵</div><h3 data-i="36">Laura Shigihara</h3><p data-i="64">Composer and sound for the original game.</p></div>
+    <div class="pillar"><div class="ico">💻</div><h3 data-i="37">Tod Semple &amp; Stephen Notley</h3><p data-i="65">Programmer and writer of the original game.</p></div>
+    <div class="pillar"><div class="ico">🏢</div><h3 data-i="38">PopCap Games &amp; EA</h3><p data-i="66">Every artist, animator and designer at PopCap and EA who worked on Plants vs. Zombies 2, Heroes and Garden Warfare.</p></div>
   </div>
-  <p style="margin-top:22px">Plants vs. Zombies and its characters belong to PopCap Games / Electronic Arts. The comics are published by Dark Horse Comics. Slay the Spire belongs to Mega Crit. All art belongs to its creators and is used here with love in a free, non-commercial fan mod.</p>
+  <p style="margin-top:22px" data-i="67">Plants vs. Zombies and its characters belong to PopCap Games / Electronic Arts. The comics are published by Dark Horse Comics. Slay the Spire belongs to Mega Crit. All art belongs to its creators and is used here with love in a free, non-commercial fan mod.</p>
 </div></section>
 
 <section id="feedback" class="soil"><div class="wrap">
-  <h2>Feedback</h2>
-  <p class="lead">Found a bug or got an idea? Fill this in and press <b>Send feedback</b>. GitHub opens with your message already typed: press its green <b>Create</b> button to post it.</p>
+  <h2 data-i="18">Feedback</h2>
+  <p class="lead" data-i="68">Found a bug or got an idea? Fill this in and press <b>Send feedback</b>. GitHub opens with your message already typed: press its green <b>Create</b> button to post it.</p>
   <form id="fb">
-    <label>Type<select name="type"><option>Bug</option><option>Balance</option><option>Idea</option><option>Other</option></select></label>
-    <label>Short summary<input name="summary" required maxlength="100" placeholder="Shotgun did not reload"></label>
-    <label>Details<textarea name="details" required maxlength="3000" placeholder="What happened? Which card, relic or fight?"></textarea></label>
-    <button class="btn sun" type="submit">Send feedback</button>
+    <label><span data-w="type">Type</span><select name="type"><option value="Bug" data-w="Bug">Bug</option><option value="Balance" data-w="Balance">Balance</option><option value="Idea" data-w="Idea">Idea</option><option value="Other" data-w="Other">Other</option></select></label>
+    <label><span data-w="summary">Short summary</span><input name="summary" required maxlength="100" placeholder="Shotgun did not reload"></label>
+    <label><span data-w="details">Details</span><textarea name="details" required maxlength="3000" placeholder="What happened? Which card, relic or fight?"></textarea></label>
+    <button class="btn sun" type="submit" data-i="75">Send feedback</button>
   </form>
-  <p>You need a free GitHub account to post. Posts are public, so leave out personal details.</p>
+  <p data-i="69">You need a free GitHub account to post. Posts are public, so leave out personal details.</p>
 </div></section>
 
 <footer><div class="wrap">
-  <p>Crazy Dave in the Spire is a free fan mod by <a href="https://github.com/AKkingStudio">AKkingStudio</a>. It is not affiliated with Mega Crit, PopCap or Electronic Arts. Plants vs. Zombies and its characters belong to PopCap/EA, and Slay the Spire belongs to Mega Crit.</p>
+  <p data-i="70">Crazy Dave in the Spire is a free fan mod by <a href="https://github.com/AKkingStudio">AKkingStudio</a>. It is not affiliated with Mega Crit, PopCap or Electronic Arts. Plants vs. Zombies and its characters belong to PopCap/EA, and Slay the Spire belongs to Mega Crit.</p>
 </div></footer>
 
 <script>
@@ -242,38 +244,65 @@ document.getElementById("fb").addEventListener("submit",e=>{
 const ICON={Attack:"⚔️",Skill:"🛡️",Power:"🌱",Curse:"💀"};
 const RAR=["All","Basic","Common","Uncommon","Rare","Token"];
 let DATA, group="All", rar="All";
+let LANG={ui:{},words:{},text:{}};
+const EN={search:"Search cards… (try “frost” or “squash”)",cards:"cards",plants:"plants",relics:"relics",elites:"elite fights",Enchantment:"Enchantment",starter:"Dave's starting relic."};
+const w=k=>LANG.words[k]||EN[k]||k;            // a word the script writes
+const tr=s=>LANG.text[s]||s;                   // card and relic text; English if not translated yet
 function chips(el, list, get, set){
-  el.innerHTML=""; list.forEach(v=>{const b=document.createElement("button");b.className="chip";b.textContent=v;
+  el.innerHTML=""; list.forEach(v=>{const b=document.createElement("button");b.className="chip";b.textContent=w(v);
     b.setAttribute("aria-pressed",get()===v);b.onclick=()=>{set(v);chips(el,list,get,set);render()};el.appendChild(b)});
 }
 function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
 function render(){
   const q=document.getElementById("q").value.toLowerCase().trim();
   const list=DATA.cards.filter(c=>(group==="All"||c.group===group)&&(rar==="All"||c.rarity===rar)
-    &&(!q||(c.name+" "+c.text.replace(/<[^>]+>/g,"")).toLowerCase().includes(q)));
-  document.getElementById("count").textContent=list.length+" card"+(list.length===1?"":"s");
+    &&(!q||[c.name,c.text,tr(c.name),tr(c.text)].join(" ").replace(/<[^>]+>/g,"").toLowerCase().includes(q)));
+  document.getElementById("count").textContent=LANG.words.count?LANG.words.count.replace("{n}",list.length):list.length+" card"+(list.length===1?"":"s");
   document.getElementById("grid").innerHTML=list.map(c=>`
     <article class="card">
       <div class="art" ${c.img?`style="background-image:url('${c.img}')"`:""}>${c.img?"":ICON[c.type]||"🃏"}</div>
       <div class="cost">${c.cost}${c.upcost!==null&&c.upcost!==undefined?`<small>${c.upcost}</small>`:""}</div>
-      <div class="body"><h3>${esc(c.name)}</h3>
-        <div class="meta"><span class="pill ${c.rarity}">${c.rarity}</span><span class="pill t">${c.type}</span></div>
-        <p>${c.text}</p></div>
+      <div class="body"><h3>${esc(tr(c.name))}</h3>
+        <div class="meta"><span class="pill ${c.rarity}">${w(c.rarity)}</span><span class="pill t">${w(c.type)}</span></div>
+        <p>${tr(c.text)}</p></div>
     </article>`).join("");
 }
-fetch("data.json").then(r=>r.json()).then(d=>{
-  DATA=d;
+function relics(){
+  document.getElementById("stats").innerHTML=
+    `<div class="stat"><b>${DATA.cards.length}</b>${w("cards")}</div><div class="stat"><b>${DATA.cards.filter(c=>c.group==="Seedpackets").length}</b>${w("plants")}</div><div class="stat"><b>${DATA.relics.length}</b>${w("relics")}</div><div class="stat"><b>4</b>${w("elites")}</div>`;
+  document.getElementById("relicGrid").innerHTML=
+    DATA.relics.map(r=>`<div class="relic"><div class="ri" ${r.img?`style="background-image:url('${r.img}')"`:""}>${r.img?"":"🏺"}</div>
+      <div><h3>${esc(tr(r.name))}</h3><p>${esc(r.text?tr(r.text):w("starter"))}</p>${r.flavor?`<i>${esc(tr(r.flavor))}</i>`:""}</div></div>`).join("")+
+    DATA.enchantments.map(e=>`<div class="relic"><div class="ri">✨</div><div><h3>${esc(tr(e.name))} <span class="pill Token">${w("Enchantment")}</span></h3><p>${esc(tr(e.text))}</p></div></div>`).join("");
+}
+// The language comes from ?lang=es in the address, then your last choice, then your browser.
+function pickLang(){
+  let l=new URLSearchParams(location.search).get("lang");
+  try{l=l||localStorage.getItem("lang")}catch(e){}
+  l=(l||navigator.language||"en").slice(0,2).toLowerCase();
+  return ["es","zh","ja"].includes(l)?l:"en";
+}
+const lang=pickLang(), menu=document.getElementById("lang");
+menu.value=lang;
+menu.onchange=()=>{try{localStorage.setItem("lang",menu.value)}catch(e){} location.search="?lang="+menu.value};
+function translatePage(){
+  if(lang==="en") return;
+  document.documentElement.lang=lang==="zh"?"zh-CN":lang;
+  if(LANG.words.title) document.title=LANG.words.title;
+  document.querySelectorAll("[data-i]").forEach(el=>{const t=LANG.ui[el.dataset.i]; if(t) el.innerHTML=t});
+  document.querySelectorAll("[data-w]").forEach(el=>el.textContent=w(el.dataset.w));
+  const f=document.getElementById("fb").elements;
+  f.summary.placeholder=w("phSummary"); f.details.placeholder=w("phDetails");
+}
+const get=u=>fetch(u).then(r=>r.json());
+Promise.all([get("data.json"), lang==="en"?LANG:get("i18n/"+lang+".json").catch(()=>LANG)]).then(([d,l])=>{
+  DATA=d; LANG=l;
+  translatePage();
   const groups=["All",...new Set(d.cards.map(c=>c.group))];
   chips(document.getElementById("groupF"),groups,()=>group,v=>group=v);
   chips(document.getElementById("rarF"),RAR,()=>rar,v=>rar=v);
-  document.getElementById("q").oninput=render;
-  document.getElementById("stats").innerHTML=
-    `<div class="stat"><b>${d.cards.length}</b>cards</div><div class="stat"><b>${d.cards.filter(c=>c.group==="Seedpackets").length}</b>plants</div><div class="stat"><b>${d.relics.length}</b>relics</div><div class="stat"><b>4</b>elite fights</div>`;
-  render();
-  document.getElementById("relicGrid").innerHTML=
-    d.relics.map(r=>`<div class="relic"><div class="ri" ${r.img?`style="background-image:url('${r.img}')"`:""}>${r.img?"":"🏺"}</div>
-      <div><h3>${esc(r.name)}</h3><p>${esc(r.text||"Dave's starting relic.")}</p>${r.flavor?`<i>${esc(r.flavor)}</i>`:""}</div></div>`).join("")+
-    d.enchantments.map(e=>`<div class="relic"><div class="ri">✨</div><div><h3>${esc(e.name)} <span class="pill Token">Enchantment</span></h3><p>${esc(e.text)}</p></div></div>`).join("");
+  const q=document.getElementById("q"); q.oninput=render; q.placeholder=w("search");
+  render(); relics();
 });
 </script>
 </body>

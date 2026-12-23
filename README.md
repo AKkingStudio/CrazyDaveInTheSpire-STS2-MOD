@@ -1,5 +1,7 @@
 # Crazy Dave in the Spire 🌻
 
+[English](README.md) · [Español](README.es.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 A **Slay the Spire 2** mod that adds **Crazy Dave** from Plants vs. Zombies as a new playable character.
 
 **Website and card list:** https://akkingstudio.github.io/CrazyDaveInTheSpire-STS2-MOD/
