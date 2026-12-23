@@ -1,6 +1,10 @@
 # Crazy Dave in the Spire 🌻
 
-[English](README.md) · [Español](README.es.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md)
+### 🌍 English · Español · 中文 · 日本語
+| | English | Español | 中文 | 日本語 |
+|---|---|---|---|---|
+| 📖 | [Read me](README.md) | [Léeme](README.es.md) | [说明](README.zh-CN.md) | [説明](README.ja.md) |
+| 🌐 | [Website](https://akkingstudio.github.io/CrazyDaveInTheSpire-STS2-MOD/?lang=en) | [Sitio web](https://akkingstudio.github.io/CrazyDaveInTheSpire-STS2-MOD/?lang=es) | [网站](https://akkingstudio.github.io/CrazyDaveInTheSpire-STS2-MOD/?lang=zh) | [サイト](https://akkingstudio.github.io/CrazyDaveInTheSpire-STS2-MOD/?lang=ja) |
 
 一个 **Slay the Spire 2** 模组，把《植物大战僵尸》的**疯狂戴夫**加入游戏，成为新的可玩角色。
 
