@@ -311,7 +311,8 @@ function translatePage(){
   const f=document.getElementById("fb").elements;
   f.summary.placeholder=w("phSummary"); f.details.placeholder=w("phDetails");
 }
-const get=u=>fetch(u).then(r=>r.json());
+const VERSION="2026-12-30-1100";   // change this whenever the card data changes, so browsers do not show an old copy
+const get=u=>fetch(u+"?v="+VERSION).then(r=>r.json());
 Promise.all([get("data.json"), lang==="en"?LANG:get("i18n/"+lang+".json").catch(()=>LANG)]).then(([d,l])=>{
   DATA=d; LANG=l;
   translatePage();
