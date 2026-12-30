@@ -21,9 +21,9 @@ h1,h2,h3{font-family:"Arial Black","Trebuchet MS",sans-serif;letter-spacing:.5px
 
 /* nav */
 nav{position:sticky;top:0;z-index:20;background:var(--soil-dk);box-shadow:0 3px 0 #0003}
-nav .wrap{display:flex;gap:6px;align-items:center;min-height:54px;flex-wrap:wrap}
+nav .wrap{display:flex;gap:4px;align-items:center;min-height:54px;flex-wrap:wrap}
 nav .brand{color:var(--sun);font-weight:900;margin-right:auto;text-decoration:none;font-family:"Arial Black",sans-serif}
-nav a.l{color:#f5e6c8;text-decoration:none;padding:6px 12px;border-radius:8px;font-weight:700}
+nav a.l{color:#f5e6c8;text-decoration:none;padding:6px 8px;border-radius:8px;font-weight:700;font-size:.95rem}
 nav a.l:hover{background:#ffffff1a}
 nav select{font:inherit;font-weight:700;border-radius:8px;padding:4px 8px;border:2px solid var(--sun);background:#fff;color:var(--ink)}
 
@@ -56,6 +56,8 @@ section .lead{margin:0 0 28px;font-size:1.1rem;max-width:70ch}
 .pillar{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:22px;box-shadow:0 6px 0 var(--ink)}
 .pillar .ico{font-size:2.4rem}
 .pillar h3{margin:8px 0}
+.news ul{margin:10px 0 0;padding-left:20px}.news li{margin:6px 0}
+.pill.Event{background:#c2487a}
 .soil{background:var(--soil);color:#f7ead2}
 .soil h2{color:var(--sun)}
 .soil a{color:var(--sun)}
@@ -116,6 +118,7 @@ footer a{color:var(--sun)}
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#top">🌻 Crazy Dave in the Spire</a>
+  <a class="l" href="#new" data-i="76">What's new</a>
   <a class="l" href="#features" data-i="0">Features</a>
   <a class="l" href="#cards" data-i="1">Cards</a>
   <a class="l" href="#relics" data-i="2">Relics</a>
@@ -142,9 +145,18 @@ footer a{color:var(--sun)}
   </div>
 </header>
 
+<section id="new" style="background:#fff1c4"><div class="wrap">
+  <h2 data-i="77">What's new</h2>
+  <p class="lead" data-i="78">The latest version is <b>v0.2</b>. Get it from the <a href="https://github.com/AKkingStudio/CrazyDaveInTheSpire-STS2-MOD/releases">Releases page</a>.</p>
+  <div class="pillars news">
+    <div class="pillar"><h3 data-i="79">In v0.2</h3><ul data-i="80"><li><b>L.E.A.F. agents:</b> Citron and Rose, each with their own cards</li><li><b>Clyde's Caves:</b> a new event with a Yeti fight and special cards</li><li><b>Gain A Lane, Parade Float</b> and more new cards</li><li>Five new relics, and animations for Dave and the enemies</li><li>An ammo wheel for the shotgun</li><li>Spanish, Chinese and Japanese</li></ul></div>
+    <div class="pillar"><h3 data-i="81">Coming in the next version</h3><ul data-i="82"><li><b>Two new zombies:</b> Cone Head and Bucket Head</li><li><b>Six zombie fights</b> in Act 1 when someone plays Dave</li><li>Nigel Blimpbottom has less health (100 → 60)</li><li>Upgraded Cattail Flood plants 2 Cattails instead of 3 (the card list already shows this)</li></ul></div>
+  </div>
+</div></section>
+
 <section id="features"><div class="wrap">
-  <h2 data-i="12">Three ways to play Dave</h2>
-  <p class="lead" data-i="40">Dave starts with 80 HP, 99 Gold, and a pot on his head. His deck mixes three kinds of cards:</p>
+  <h2 data-i="12">Four ways to play Dave</h2>
+  <p class="lead" data-i="40">Dave starts with 80 HP, 99 Gold, and a pot on his head. His deck mixes four kinds of cards:</p>
   <div class="pillars">
     <div class="pillar"><div class="ico">🌱</div><h3 data-i="19">Seedpackets</h3>
       <p data-i="41">Plant Peashooters, Sunflowers, Wall-Nuts, Chompers and 40+ more. Each plant sits on Dave and acts by itself every turn. Plants ignore your Strength, but they <i>do</i> hit harder on Vulnerable enemies. Freeze enemies solid with Frost, boost plants with Flower Pots, and pass the Sun around for extra energy.</p></div>
@@ -152,6 +164,8 @@ footer a{color:var(--sun)}
       <p data-i="42">Dave's inventions: Melon Mortar Strikes, a Life-Size T-Rex That Breathes Fire, Zombie Punch Gloves, and Flower-Bot, a robot buddy who takes hits for you. Most of these cards make your garden stronger.</p></div>
     <div class="pillar"><div class="ico">💥</div><h3 data-i="21">Shotgun</h3>
       <p data-i="43">Load shells, then Shoot. The oldest shell fires first. Birdshot hits everyone, Slugs hit twice as hard, Taco shells... are tacos. Rack to clear old shells and keep the special ones coming.</p></div>
+    <div class="pillar"><div class="ico">🍊</div><h3 data-i="83">L.E.A.F. agents</h3>
+      <p data-i="84">Call in Citron or Rose and get their whole set of cards. Citron rolls into Ball Form to flatten everyone. Rose stops time, turns enemies into goats and blasts what's left.</p></div>
   </div>
 </div></section>
 
@@ -168,19 +182,22 @@ footer a{color:var(--sun)}
 
 <section id="relics" class="soil"><div class="wrap">
   <h2 data-i="14">Relics &amp; enchantments</h2>
-  <p class="lead" data-i="46">Dave's starting relic is the Pot. Here's the rest of his collection.</p>
+  <p class="lead" data-i="46">Dave's starting relic is Twiddydinkies. Here's the rest of his collection.</p>
   <div class="relics" id="relicGrid"></div>
 </div></section>
 
 <section id="enemies"><div class="wrap">
   <h2 data-i="15">New enemies &amp; events</h2>
-  <p class="lead" data-i="47">These elites and events can show up in any run, whatever character you play.</p>
+  <p class="lead" data-i="47">The elites and Eightball's Spider Shop can show up in any run. The other events and the zombie fights only appear when someone is playing Crazy Dave.</p>
   <div class="enemies">
     <div class="enemy"><img src="img/misc/gargantuar.png" alt=""><h3 data-i="22">Gargantuar</h3><p data-i="48">Act 1 elite. Swings a telephone pole, and throws an Imp at you once he's hurt.</p></div>
     <div class="enemy"><img src="img/misc/gargantuar_prime.png" alt=""><h3 data-i="23">Gargantuar Prime</h3><p data-i="49">Act 2 elite. Fires a laser that burns, and launches a Bug Bot Imp.</p></div>
     <div class="enemy"><img src="img/misc/reginald.png" alt=""><h3 data-i="24">Reginald</h3><p data-i="50">Act 1 elite. Throws a disco party with Backup Dancers on every side.</p></div>
     <div class="enemy"><img src="img/misc/nigel.png" alt=""><h3 data-i="25">The Manor</h3><p data-i="51">An event: take an ice cream that never melts, or ride the elevator and fight Nigel, FrogPantz and Tugboat for loot.</p></div>
     <div class="enemy"><div style="height:150px;display:grid;place-items:center;font-size:5rem">🕷️</div><h3 data-i="26">Eightball's Spider Shop</h3><p data-i="52">An event: buy a Spider Swarm card, or buy everything and get the Bag Of Icky Things too.</p></div>
+    <div class="enemy"><img src="img/misc/yeti_zombie.png" alt=""><h3 data-i="85">Clyde's Caves</h3><p data-i="86">Act 3 event. Grab a cupcake and leave, or go deeper and fight a Yeti Zombie and three Brown Coats.</p></div>
+    <div class="enemy"><img src="img/misc/cone_head.png" alt=""><h3 data-i="87">Cone Head</h3><p data-i="88">Coming next version. A Brown Coat with 5 Plating.</p></div>
+    <div class="enemy"><img src="img/misc/bucket_head.png" alt=""><h3 data-i="89">Bucket Head</h3><p data-i="90">Coming next version. Like Cone Head, but with 10 Plating.</p></div>
   </div>
 </div></section>
 
@@ -242,7 +259,7 @@ document.getElementById("fb").addEventListener("submit",e=>{
   if(!window.open(url,"_blank")) location.href=url;
 });
 const ICON={Attack:"⚔️",Skill:"🛡️",Power:"🌱",Curse:"💀"};
-const RAR=["All","Basic","Common","Uncommon","Rare","Token"];
+const RAR=["All","Basic","Common","Uncommon","Rare","Token","Event"];
 let DATA, group="All", rar="All";
 let LANG={ui:{},words:{},text:{}};
 const EN={search:"Search cards… (try “frost” or “squash”)",cards:"cards",plants:"plants",relics:"relics",elites:"elite fights",Enchantment:"Enchantment",starter:"Dave's starting relic."};
@@ -269,7 +286,7 @@ function render(){
 }
 function relics(){
   document.getElementById("stats").innerHTML=
-    `<div class="stat"><b>${DATA.cards.length}</b>${w("cards")}</div><div class="stat"><b>${DATA.cards.filter(c=>c.group==="Seedpackets").length}</b>${w("plants")}</div><div class="stat"><b>${DATA.relics.length}</b>${w("relics")}</div><div class="stat"><b>4</b>${w("elites")}</div>`;
+    `<div class="stat"><b>${DATA.cards.length}</b>${w("cards")}</div><div class="stat"><b>${DATA.cards.filter(c=>c.group==="Seedpackets").length}</b>${w("plants")}</div><div class="stat"><b>${DATA.relics.length}</b>${w("relics")}</div><div class="stat"><b>3</b>${w("elites")}</div>`;
   document.getElementById("relicGrid").innerHTML=
     DATA.relics.map(r=>`<div class="relic"><div class="ri" ${r.img?`style="background-image:url('${r.img}')"`:""}>${r.img?"":"🏺"}</div>
       <div><h3>${esc(tr(r.name))}</h3><p>${esc(r.text?tr(r.text):w("starter"))}</p>${r.flavor?`<i>${esc(tr(r.flavor))}</i>`:""}</div></div>`).join("")+

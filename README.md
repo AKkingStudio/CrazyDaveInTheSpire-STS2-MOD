@@ -11,14 +11,17 @@ A **Slay the Spire 2** mod that adds **Crazy Dave** from Plants vs. Zombies as a
 **Website and card list:** https://akkingstudio.github.io/CrazyDaveInTheSpire-STS2-MOD/
 
 ## What's inside
-- **A new character:** Crazy Dave (80 HP, 99 Gold, starts with the Pot relic).
-- **150+ cards** in three styles:
+- **A new character:** Crazy Dave (80 HP, 99 Gold, starts with the Twiddydinkies relic).
+- **170+ cards** in four styles:
   - **Seedpackets:** plant 48 different plants. Each one acts by itself every turn.
   - **Engineering:** gadgets and tricks that make your garden stronger.
   - **Shotgun:** load shells, then Shoot. Birdshot, Slugs, Taco shells and more.
+  - **L.E.A.F. agents:** call in Citron or Rose to get their whole set of cards.
 - **Relics and enchantments,** including Twiddydinkies, Penny, Seeded and Shell Holder.
 - **New elites:** Gargantuar, Gargantuar Prime and Reginald.
-- **New events:** The Manor and Eightball's Spider Shop.
+- **New events:** The Manor, Clyde's Caves and Eightball's Spider Shop.
+
+See everything that changed in the [change log](CHANGELOG.md).
 
 ## Install
 1. Install **BaseLib**.
