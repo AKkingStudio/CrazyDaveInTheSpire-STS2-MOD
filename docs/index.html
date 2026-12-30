@@ -154,6 +154,14 @@ footer a{color:var(--sun)}
   </div>
 </div></section>
 
+<section id="artists" style="background:#5865f2;color:#fff;text-align:center"><div class="wrap">
+  <div style="font-size:3rem;line-height:1" aria-hidden="true">🎨</div>
+  <h2 style="color:var(--sun)" data-i="91">Calling All Artists!</h2>
+  <p class="lead" style="margin:10px auto 8px" data-i="92">The mod is still in development right now and the most difficult part is finding artwork for cards! Please join the Discord for more info!</p>
+  <p style="margin:0 0 24px;font-weight:900" data-i="93">(AI art is not welcome)</p>
+  <a class="btn sun" href="https://discord.gg/pUXFAeawgP" target="_blank" rel="noopener" data-i="94">💬 Join the Discord</a>
+</div></section>
+
 <section id="features"><div class="wrap">
   <h2 data-i="12">Four ways to play Dave</h2>
   <p class="lead" data-i="40">Dave starts with 80 HP, 99 Gold, and a pot on his head. His deck mixes four kinds of cards:</p>
@@ -311,7 +319,7 @@ function translatePage(){
   const f=document.getElementById("fb").elements;
   f.summary.placeholder=w("phSummary"); f.details.placeholder=w("phDetails");
 }
-const VERSION="2026-12-30-1100";   // change this whenever the card data changes, so browsers do not show an old copy
+const VERSION="2026-12-30-1328";   // change this whenever the card data changes, so browsers do not show an old copy
 const get=u=>fetch(u+"?v="+VERSION).then(r=>r.json());
 Promise.all([get("data.json"), lang==="en"?LANG:get("i18n/"+lang+".json").catch(()=>LANG)]).then(([d,l])=>{
   DATA=d; LANG=l;
